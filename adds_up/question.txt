@@ -1,0 +1,20 @@
+You get worked examples from official tax regulations. The numbers in them carry tags such as {n7}. In every example the tags start again with {n1}.
+
+A few examples contain a printing mistake: one printed number is wrong, so that it contradicts the other numbers of the same example. Most examples are right. Check every calculation in every example, and find the wrong numbers.
+
+Rules:
+- Name a number only if the printed numbers of the example really contradict each other. Rounding is no mistake.
+- One line for each wrong number: its tag, the right number, and a proof. The proof is one calculation, written with tags of this example, that is false with the printed number and true with the right number. For example, if {n9} is printed as $4,238, {n3} is $88,896 and {n4} is $84,758:
+n9 -> $4,138 | n9 = n3 - n4
+- If the same amount is printed twice with different numbers, the proof is for example: n12 = n2
+- A proof has one tag on the left side of the = sign. It may use tags, + - * / ( ) min max, and plain constants such as 12 or 365.
+
+Work only in your folder. Do not use the internet, a browser or a connected service.
+
+Answer only in this form, with every example in the same order:
+#A1 none
+#A2
+n9 -> $4,138 | n9 = n3 - n4
+#A3 none
+
+The examples stand in the file examples.txt in your folder:

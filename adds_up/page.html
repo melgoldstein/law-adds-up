@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the law add up?</title>
+<style>
+:root{--paper:#fffdf8;--page:#f4efe4;--ink:#1f1c18;--soft:#6d675f;--line:#e2dccf;--red:#c4262e}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:28px 24px 60px}h1{font:700 40px/1.15 Georgia,serif;margin:0 0 8px;max-width:26em}h2{font:700 24px/1.25 Georgia,serif;margin:44px 0 6px}
+p{margin:.4em 0;max-width:62em}.soft{color:var(--soft)}.red{color:var(--red)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:20px}@media(max-width:900px){.two{grid-template-columns:1fr}h1{font-size:30px}}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px 18px}svg{width:100%;height:auto;display:block;font-family:system-ui,sans-serif}
+.hit{cursor:pointer}.hit:hover rect,.hit.on rect{fill:#f3d9d6}.card{position:sticky;top:12px;max-height:94vh;overflow:auto}
+.law{font:16px/1.6 Georgia,serif;border-top:1px solid var(--line);margin-top:10px;padding-top:8px}.law p{margin:.5em 0}.law .row{font:13px/1.5 ui-monospace,Consolas,monospace;margin:0;white-space:pre-wrap}.gap{color:var(--soft)}
+del{color:var(--red);font-weight:700;text-decoration-thickness:2px}ins{color:var(--red);text-decoration:none;font:italic 700 1.15em "Segoe Print","Bradley Hand",cursive}
+mark{background:#fff0a8;color:inherit;padding:0 2px;border-radius:2px}.calc{font:600 18px/1.5 ui-monospace,Consolas,monospace;margin:8px 0 2px}
+canvas{width:100%;display:block;cursor:pointer}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}td:last-child{white-space:nowrap}tr[data-k]{cursor:pointer}tr[data-k]:hover{background:#faf3e2}
+details summary{cursor:pointer;margin-top:10px}a{color:#1a5fb4}button{font:inherit;padding:4px 12px;border:1px solid var(--line);border-radius:5px;background:#fff;cursor:pointer}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;padding:6px 10px;border-radius:5px;font-size:13px;max-width:360px;display:none;z-index:9}
+</style></head><body><main>
+<h1><span class="red">{{EXAMPLES}} worked examples</span> in today's US tax regulations do not add up.</h1>
+<p>They hold {{MISTAKES}} contradictions. AI readers accused a number, a program with exact fractions found no harmless reading, and at least two of three fresh AI defenders gave up on the printed text. <b>Half of these contradictions have been law for {{MEDIAN}} years or longer.</b></p>
+<div class="two">
+<div class="box"><b>One line = one contradiction, from the first yearly edition that prints it until today.</b> <span class="soft">Click a line.</span>{{LIFE}}</div>
+<div class="box card" id="card" aria-live="polite"></div></div>
+<h2>The whole title: {{READ}} worked examples</h2>
+<p class="soft">One cell = one example with at least three amounts, in the order of the law. Red = its numbers do not add up. Click a red cell.</p>
+<div class="box"><canvas id="wall"></canvas></div>
+<h2>What did the AI proofreaders miss?</h2>
+<p>While they read the law, they also met mistakes that we had hidden: one random digit changed, or two swapped. They knew that the text has a few printing mistakes, but not that we had planted some. Counted here are only the slips that an AI could show with a calculation after it had been told where they are.</p>
+<div class="box">{{BARS}}</div>
+<h2>All {{MISTAKES}} contradictions</h2>
+<details open><summary>Table</summary><div class="box" style="overflow:auto"><table><thead><tr><th>Section</th><th>Printed</th><th>Should be</th><th>Calculation with the printed numbers</th><th>Law since</th></tr></thead><tbody>{{TABLE}}</tbody></table></div></details>
+<p class="soft">Text: Title 26 of the Code of Federal Regulations, official XML of {{DATE}}, public domain. "Should be" is the number that makes the calculation true. The mistake can also sit in another number of the same calculation (“or rather” says where an AI that read the whole list again thinks so): only the agency can say what the text should be. This is no legal or tax advice.</p>
+</main><div id="tip"></div>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),tip=$('#tip')
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))
+let now=-1
+function show(k){now=k;const c=D.cards[k];document.querySelectorAll('.hit').forEach(g=>g.classList.toggle('on',g.dataset.k==k))
+$('#card').innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px"><b>26 CFR § ${esc(c.sec)}</b><span><button id="prev">‹</button> <button id="next">›</button></span></div>
+<div class="calc">${esc(c.calc)} <span class="red">✗</span></div><div>The printed numbers give <b>${esc(c.gives||'something else')}</b>. Wrong since: <b>${c.since}</b>.</div>${c.instead?`<div><b>Or rather:</b> ${esc(c.instead)}.</div>`:''}
+<div class="soft" style="font-size:14px">Found by: ${esc(c.who)}. A defender: “${esc(c.said)}”</div><div class="law">${c.html}</div>
+<div style="font-size:14px"><a href="https://www.ecfr.gov/current/title-26/section-${encodeURIComponent(c.sec)}" rel="noreferrer">See it in the official law ↗</a></div>`
+$('#prev').onclick=()=>show((k+D.cards.length-1)%D.cards.length);$('#next').onclick=()=>show((k+1)%D.cards.length)
+const d=$('#card del'),box=$('#card');box.scrollTop=0;if(d)box.scrollTop=Math.max(0,d.getBoundingClientRect().top-box.getBoundingClientRect().top-box.clientHeight*.55);draw()}
+const say=(e,k)=>{const c=D.cards[k];tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-370)+'px';tip.style.top=(e.clientY+14)+'px';tip.textContent=`§ ${c.sec}: ${c.printed} is printed, ${c.right} would fit, since ${c.since}`}
+document.querySelectorAll('.hit').forEach(g=>{g.onclick=()=>show(+g.dataset.k);g.onmousemove=e=>say(e,+g.dataset.k);g.onmouseleave=()=>tip.style.display='none'})
+document.querySelectorAll('tr[data-k]').forEach(r=>r.onclick=()=>{show(+r.dataset.k);$('#card').scrollIntoView({block:'center',behavior:'smooth'})})
+const cv=$('#wall'),order=[];{let j=0;for(const ch of D.wall)order.push(ch=='#'?D.at[j++]:-1)}
+let cols=0,size=0
+function draw(){const w=cv.clientWidth,r=devicePixelRatio||1;size=w>900?9:7;cols=Math.floor(w/size);const rows=Math.ceil(D.wall.length/cols);cv.style.height=rows*size+'px';cv.width=w*r;cv.height=rows*size*r
+const g=cv.getContext('2d');g.scale(r,r);for(let i=0;i<D.wall.length;i++){const x=i%cols*size,y=Math.floor(i/cols)*size,k=order[i];if(k<0){g.fillStyle=D.wall[i]=='.'?'#d8d2c4':'#f1ece1';g.fillRect(x,y,size-2,size-2)}}
+for(let i=0;i<D.wall.length;i++){const k=order[i];if(k>=0){const x=i%cols*size,y=Math.floor(i/cols)*size;g.fillStyle='#c4262e';g.fillRect(x-1,y-1,size,size);if(k==now){g.strokeStyle='#1f1c18';g.lineWidth=2;g.strokeRect(x-3,y-3,size+4,size+4)}}}}
+const at=e=>{const b=cv.getBoundingClientRect(),i=Math.floor((e.clientY-b.top)/size)*cols+Math.floor((e.clientX-b.left)/size);return order[i]??-1}
+cv.onclick=e=>{const k=at(e);if(k>=0)show(k)};cv.onmousemove=e=>{const k=at(e);if(k>=0)say(e,k);else tip.style.display='none'};cv.onmouseleave=()=>tip.style.display='none'
+addEventListener('resize',draw);addEventListener('keydown',e=>{if(e.key=='ArrowRight')show((now+1)%D.cards.length);if(e.key=='ArrowLeft')show((now+D.cards.length-1)%D.cards.length)})
+show({{START}})
+</script></body></html>

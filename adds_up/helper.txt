@@ -1,0 +1,16 @@
+You get worked examples from official tax regulations. The numbers in them carry tags such as {n7}. In every example one number was changed on purpose. Below each example you read which one, and what was printed there before.
+
+Can a careful reader notice the change from the example alone? Only if the changed number now contradicts other printed numbers of the same example. Look for one calculation that the text itself makes or implies, that was true before the change and is false now. Do not combine numbers that have nothing to do with each other.
+
+Rules:
+- Write the calculation with tags of this example. It has one tag on the left side of the = sign, and it must use the tag of the changed number. It may use tags, + - * / ( ) min max, and plain constants such as 12 or 365.
+- If the same amount is printed at another place too, the calculation is for example: n12 = n2
+- If nothing in the example depends on the changed number, answer "none".
+
+Work only in your folder. Do not use the internet, a browser or a connected service.
+
+Answer with one line for each example, in the same order, and nothing else. After the arrow stands the number before the change:
+S1 n9 -> $4,138 | n9 = n3 - n4
+S2 none
+
+The examples stand in the file slips.txt in your folder:

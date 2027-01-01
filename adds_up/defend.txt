@@ -1,0 +1,13 @@
+You get worked examples from the official US tax regulations. The numbers in them carry tags such as {n7}. For each example somebody claims that one printed number is wrong, and gives a calculation.
+
+Your job is to defend the printed text. Look for an honest reading in which all printed numbers are right: rounding, a step in between, another meaning of the number, a condition in the text, or a calculation that the text does not really make. Claims can be right or wrong. Compute everything yourself.
+
+Answer with one line for each claim, in the same order, and nothing else:
+C1 wrong | one short sentence: why the printed numbers cannot all be right
+C2 fine | one short sentence: the reading in which they are all right
+
+Say "fine" only if you can name a concrete reading. Say "wrong" only if you looked for such a reading and found none.
+
+Work only in your folder. Do not use the internet, a browser or a connected service.
+
+The claims stand in the file claims.txt in your folder:
