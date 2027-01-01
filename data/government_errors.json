@@ -1,0 +1,8 @@
+[
+ {"notice": "FR Doc. 00-3564", "example": "1.367(e)-2#1", "near": "", "was": "$15 (60 × .25)", "now": "$45 (60 × .75)"},
+ {"notice": "FR Doc. 00-5246", "example": "1.197-2#16", "near": "", "was": "40-percent, and B", "now": "60-percent, and B"},
+ {"notice": "FR Doc. 04-7514", "example": "1.168(i)-6#9", "near": "additional first year depreciation deduction of $277", "was": "$277", "now": "$278"},
+ {"notice": "FR Doc. 95-26786", "example": "1.881-3#20", "near": "FP lends DM", "was": "5,000,000", "now": "10,000,000"},
+ {"notice": "FR Doc. 95-7857", "example": "1.263A-9#3", "near": "", "was": "$2,500,000", "now": "$2,500,00"},
+ {"notice": "FR Doc. 99-32915", "example": "20.2056(b)-4#6", "near": "marital deduction", "was": "$2,000,000", "now": "$1,800,000"}
+]

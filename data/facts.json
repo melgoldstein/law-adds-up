@@ -1,0 +1,166 @@
+{
+ "examples": 8894,
+ "examples_with_a_picture_that_nobody_saw": 144,
+ "left_out": 5,
+ "read": 8683,
+ "mistakes": 147,
+ "examples_with_a_mistake": 138,
+ "sections_with_a_mistake": 113,
+ "all_three_defenders_gave_up": 144,
+ "calculation_is_printed_in_the_law": 19,
+ "age": {
+  "median": 28,
+  "already_there_in_the_oldest_edition_online": 98,
+  "came_in_later": 49,
+  "once_printed_right": 0
+ },
+ "readers": {
+  "haiku": {
+   "runs": 535,
+   "slips": {
+    "found": 195,
+    "of": 300,
+    "low": 0.594,
+    "high": 0.702
+   },
+   "slips_that_can_be_shown": {
+    "found": 191,
+    "of": 234,
+    "low": 0.762,
+    "high": 0.861
+   },
+   "script_on_the_same_slips": {
+    "found": 15,
+    "of": 300,
+    "low": 0.031,
+    "high": 0.081
+   },
+   "script_on_slips_that_can_be_shown": {
+    "found": 15,
+    "of": 234,
+    "low": 0.039,
+    "high": 0.103
+   },
+   "old_government_mistakes": [
+    2,
+    5
+   ],
+   "right_accusations_of_slips": {
+    "contradiction": 187,
+    "harmless": 5,
+    "no repair": 2,
+    "not in the text": 4,
+    "unreadable": 6
+   },
+   "accusations_that_are_unreadable_or_use_numbers_not_in_the_text": 17,
+   "examples": 8584,
+   "accusations": 192,
+   "contradictions": 173,
+   "called_false_by_the_defenders": 66,
+   "of_these_stopped_by_the_judge": 9,
+   "false_alarms_per_1000_examples": 6.6,
+   "mistakes": 114,
+   "mistakes_nobody_else_found": 79,
+   "script_false_alarms_per_1000_on_the_same_examples": 2.8
+  },
+  "sonnet": {
+   "runs": 179,
+   "slips": {
+    "found": 93,
+    "of": 109,
+    "low": 0.775,
+    "high": 0.908
+   },
+   "slips_that_can_be_shown": {
+    "found": 86,
+    "of": 87,
+    "low": 0.938,
+    "high": 0.998
+   },
+   "script_on_the_same_slips": {
+    "found": 7,
+    "of": 109,
+    "low": 0.031,
+    "high": 0.127
+   },
+   "script_on_slips_that_can_be_shown": {
+    "found": 7,
+    "of": 87,
+    "low": 0.04,
+    "high": 0.157
+   },
+   "old_government_mistakes": [
+    0,
+    0
+   ],
+   "right_accusations_of_slips": {
+    "contradiction": 92,
+    "harmless": 1,
+    "not in the text": 2,
+    "unreadable": 2
+   },
+   "accusations_that_are_unreadable_or_use_numbers_not_in_the_text": 3,
+   "examples": 2779,
+   "accusations": 67,
+   "contradictions": 55,
+   "called_false_by_the_defenders": 4,
+   "of_these_stopped_by_the_judge": 3,
+   "false_alarms_per_1000_examples": 0.4,
+   "mistakes": 52,
+   "mistakes_nobody_else_found": 25,
+   "script_false_alarms_per_1000_on_the_same_examples": 1.1
+  },
+  "script": {
+   "examples": 8683,
+   "accusations": 46,
+   "contradictions": 46,
+   "called_false_by_the_defenders": 25,
+   "of_these_stopped_by_the_judge": 0,
+   "false_alarms_per_1000_examples": 2.9,
+   "mistakes": 21,
+   "mistakes_nobody_else_found": 5
+  }
+ },
+ "defenders": {
+  "runs": 111,
+  "claims": 362,
+  "gave_up_on_hidden_slips": [
+   39,
+   40
+  ],
+  "gave_up_on_false_claims": [
+   0,
+   40
+  ],
+  "accusations_of_the_real_law": 282,
+  "called_false": 94,
+  "of_these_let_pass_by_the_judge": 83,
+  "upheld_but_thrown_out_by_the_judge": 18
+ },
+ "lexifina": {
+  "number_faults_in_our_examples": 86,
+  "the_judge_can_show": 42,
+  "found_alone_by": {
+   "haiku": {
+    "found": 27,
+    "script": 6,
+    "of": 37
+   },
+   "sonnet": {
+    "found": 14,
+    "script": 2,
+    "of": 17
+   }
+  },
+  "confirmed_and_on_their_list": 36,
+  "confirmed_and_not_on_their_list": 111
+ },
+ "two_readers": {
+  "examples": 2680,
+  "haiku": 28,
+  "sonnet": 48,
+  "both": 24,
+  "one_or_both": 52,
+  "estimate_of_all": 56
+ }
+}

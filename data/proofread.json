@@ -1,0 +1,74 @@
+[
+ {
+  "example": "1.1272-1#7",
+  "tag": "n10",
+  "instead": "“ten” semiannual payments should be five annual ones, and $6,000 is right (the same misprint as the other contradiction of this example)",
+  "sure": true
+ },
+ {
+  "example": "1.1341-1#3",
+  "tag": "n27",
+  "instead": "$10,000 should be $10,100",
+  "sure": true
+ },
+ {
+  "example": "1.162-31#13",
+  "tag": "n16",
+  "instead": "$88,896 should be $88,996",
+  "sure": true
+ },
+ {
+  "example": "1.163(j)-6#19",
+  "tag": "n238",
+  "instead": "the second number in “($15 − $5)” should be $10",
+  "sure": true
+ },
+ {
+  "example": "1.411(b)-1#6",
+  "tag": "n12",
+  "instead": "0.02 should be 0.03",
+  "sure": true
+ },
+ {
+  "example": "1.45Y-4#5",
+  "tag": "n6",
+  "instead": "$500,000 should be $1,500,000",
+  "sure": true
+ },
+ {
+  "example": "1.861-9T#4",
+  "tag": "n11",
+  "instead": "$99.22 and $1.22 should be $99.12 and $1.12",
+  "sure": true
+ },
+ {
+  "example": "20.2031-7A#2",
+  "tag": "n6",
+  "instead": "3.7808 should be 3.7908",
+  "sure": true
+ },
+ {
+  "example": "1.1502-36#17",
+  "tag": "n21",
+  "instead": "the change of goodwill from $30 to $0 is right, and the amounts of Class V are wrong",
+  "sure": true
+ },
+ {
+  "example": "1.1502-36#17",
+  "tag": "n22",
+  "instead": "the change of goodwill from $30 to $0 is right, and the amounts of Class V are wrong",
+  "sure": true
+ },
+ {
+  "example": "1.457-4#8",
+  "tag": "n5",
+  "instead": "perhaps the 10 percent is wrong, not the $1,000",
+  "sure": false
+ },
+ {
+  "example": "1.141-4#3",
+  "tag": "n6",
+  "instead": "it is not clear which of the four numbers is wrong",
+  "sure": false
+ }
+]

@@ -1,0 +1,826 @@
+{
+ "source": "https://github.com/lexifina/lean-us-law (results/faults.jsonl, CC0 1.0), fetched 29 December 2026: all rows of kind figureSlip in 26 CFR whose words stand in one of our examples. \"line\" was added by us: a Claude Opus 5.6 agent translated the explanation into a calculation with our tags. \"also\": more rows about a number that we found wrong too. For them we searched all 7,967 rows of 26 CFR for the printed and the right number of each of our mistakes, and an AI agent read every hit.",
+ "rows": [
+  {
+   "id": "86b754c23d01",
+   "citation": "26 CFR 1.1001-1(b)(4)",
+   "words": "plus capitalized taxes of $570",
+   "explanation": "Example 3 transposes $750 as $570 in the parenthetical explaining the $50,750 adjusted basis.",
+   "shape": "",
+   "example": "1.1001-1#3",
+   "line": "n7 -> $750 | n7 = n5 - n6"
+  },
+  {
+   "id": "07c02b3f4a2a",
+   "citation": "26 CFR 1.1014-8(b)",
+   "words": "Uniform basis immediately after decedent's death $1,000 Depreciation allowed following decedent's death 150 $350",
+   "explanation": "$1,000 minus $150 equals $850, not $350, and the final total of $1,089 requires $850 plus $239.",
+   "shape": "arithmetic",
+   "example": "1.1014-8#3",
+   "line": "n5 -> $850 | n5 = n3 - n4"
+  },
+  {
+   "id": "2a134373480f",
+   "citation": "26 CFR 1.108-2(d)",
+   "words": "except that on January 1, 1992, P sells S's indebtedness to J",
+   "explanation": "Example 2 states P sells the indebtedness on January 1, 1992, but computes P's gain on the disposition using P's adjusted basis on January 1, 1993 after a year of accrued OID.",
+   "shape": "arithmetic",
+   "example": "1.108-2#2",
+   "line": ""
+  },
+  {
+   "id": "0ce5f68f01fc",
+   "citation": "26 CFR 1.108-7(d)(2)(ii)",
+   "words": "do not exceed A's share of the excluded COD income for 2008 ($15,000).",
+   "explanation": "Example 5(ii) refers to excluded COD income for 2008, conflicting with Example 5(i), which sets the discharge in the 2009 taxable year.",
+   "shape": "",
+   "example": "1.108-7#5",
+   "line": ""
+  },
+  {
+   "id": "6b8514762498",
+   "citation": "26 CFR 1.1082-6(c)",
+   "words": "550,000/ 1,000,000ths of $600,000",
+   "explanation": "Example 1 states 550,000/1,000,000ths of $600,000 equals $300,000, conflicting with the $500,000 FMV and the arithmetic.",
+   "shape": "arithmetic",
+   "example": "1.1082-6#1",
+   "line": "n10 -> 500,000 | n9 = n10 * n11 / 1000000"
+  },
+  {
+   "id": "e9a8089f40d6",
+   "citation": "26 CFR 1.122-1(c)(5)",
+   "words": "C's taxable disability retirement pay for 1966 is $300 computed as follows:",
+   "explanation": "Example 5 states taxable retirement pay is $300 (matching $9,000 minus $8,700), but the table's bottom line gives 800.",
+   "shape": "",
+   "example": "1.122-1#5",
+   "line": "n4 -> $800 | n4 = n12"
+  },
+  {
+   "id": "8fe85a19ef97",
+   "citation": "26 CFR 1.1232-3A(a)(2)(ii)",
+   "words": "allowed a deduction, in computing adjusted gross income, of $601.25 in 1975",
+   "explanation": "Line (5) of Example 6 computes the adjustment as \"601.55\" ($4,070.10 minus $3,468.55), and the next sentence decreases basis by \"$601.55\", but the text in between states a deduction \"of $601.25 in 1975\".",
+   "shape": "arithmetic",
+   "example": "1.1232-3A#4",
+   "line": ""
+  },
+  {
+   "id": "b4a0a9b8a73c",
+   "citation": "26 CFR 1.1244(c)-2(b)(3)(iii)(B)",
+   "words": "written agreement dated September 1, 1981",
+   "explanation": "Example 2 first states an agreement is \"dated September 1, 1981\", then refers to the same agreement as \"The agreement of September 1, 1979\", and is missing a closing parenthesis after \"$1,000,000,\".",
+   "shape": "",
+   "example": "1.1244(c)-2#2",
+   "line": ""
+  },
+  {
+   "id": "48edc5af9efd",
+   "citation": "26 CFR 1.1248-2(e)(3)(iii)",
+   "words": "Total earnings and profits attributable to block $15,000",
+   "explanation": "The text states \"earnings and profits of F and of G attributable to the block are $15,500\" from adding \"$8,000\" and \"$7,500\", yet the table concludes \"Total earnings and profits attributable to block $15,000\".",
+   "shape": "",
+   "example": "1.1248-2#3",
+   "line": "n18 -> $15,500 | n18 = n16 + n17"
+  },
+  {
+   "id": "7d14efe1e50b",
+   "citation": "26 CFR 1.1248-2(e)(3)(iii)",
+   "words": "the amount of $2,800 which was distributed to Green by F on January 15, 1967, is excluded from his gross income under section 959(a)(1)",
+   "explanation": "Example 2 states \"the amount of $2,800 which was distributed to Green by F on January 15, 1967, is excluded from his gross income under section 959(a)(1)\", contradicting its computation using \"an exclusion under section 959(a)(1) ($2,300)\".",
+   "shape": "",
+   "example": "1.1248-2#2",
+   "line": "n2 -> $2,300 | n2 = n6"
+  },
+  {
+   "id": "9ff374cd4e8d",
+   "citation": "26 CFR 1.1251-2(c)",
+   "words": "Less recapture in 1973 (13,925)",
+   "explanation": "Part IV.1.b lists 1973 recapture as $13,925 instead of $3,925, though the resulting subtotal ($154,000) in IV.1.e actually subtracts $3,925.",
+   "shape": "",
+   "example": "1.1251-2#12",
+   "line": "n144 -> 3,925 | n144 = n136"
+  },
+  {
+   "id": "377080d1ec4c",
+   "citation": "26 CFR 1.1252-1(d)",
+   "words": "the gross profit realized on each installment payment is $2,250, i.e., $6,750 × ($67,500).",
+   "explanation": "$6,750 × $67,500 does not equal $2,250; the numerator ($22,500) of the gross profit ratio is missing.",
+   "shape": "",
+   "example": "1.1252-1#3",
+   "line": ""
+  },
+  {
+   "id": "c131b0b795f7",
+   "citation": "26 CFR 1.1273-2(f)(2)(ii)",
+   "words": "is −$686,000 ($700,000 minus $14,000)",
+   "explanation": "In paragraph (g)(5) Example 2(ii), a minus sign precedes $686,000, making it negative, which contradicts both the parenthetical subtraction ($700,000 minus $14,000) and the positive $686,000 figure used two sentences later.",
+   "shape": "",
+   "example": "1.1273-2#2",
+   "line": ""
+  },
+  {
+   "id": "09bc4d87595c",
+   "citation": "26 CFR 1.1297-2(b)(4)(iii)",
+   "words": "Accordingly, TFC takes into account the net $5x loss from the sales of property by FS.",
+   "explanation": "TFC owns 25% of FS, so its proportionate share of FS's $5x net loss ($50x gain minus $55x loss) is $1.25x, not $5x, making TFC's resulting gross income $13.75x rather than $10x.",
+   "shape": "",
+   "example": "1.1297-2#3",
+   "line": "n12 -> $1.25 | n12 = (n5 - n4) * n7 / n6"
+  },
+  {
+   "id": "48e728df7300",
+   "citation": "26 CFR 1.1298-2(f)(1)(ii)(C)",
+   "words": "during the first quarter of Year 1",
+   "explanation": "Example 2 states TFC earned $4x ($1x per quarter) and $12x ($3x per quarter) 'during the first quarter of Year 1', conflicting with the quarterly rates that require four quarters (all of Year 1).",
+   "shape": "",
+   "example": "1.1298-2#2",
+   "line": ""
+  },
+  {
+   "id": "7686c7316192",
+   "citation": "26 CFR 1.1348-2(d)(3)(ii)",
+   "words": "A's total earned income is $36,000 ($80,000 + $60,000).",
+   "explanation": "In Example 5, salary is $80,000 and laundry earned income is $6,000 (total $86,000), clashing with '$36,000 ($80,000 + $60,000)', which is also internally inconsistent.",
+   "shape": "",
+   "example": "1.1348-2#5",
+   "line": "n9 -> $86,000 | n9 = n10 + n6"
+  },
+  {
+   "id": "f6a5c6fb494d",
+   "citation": "26 CFR 1.1367-1(h)",
+   "words": "a basis of $5 per share in the second block of 100 shares",
+   "explanation": "Example 2(ii) describes the second block as 100 shares, conflicting with Example 2(i), which states that the additional block consists of 50 shares (making 100 shares in total).",
+   "shape": "",
+   "example": "1.1367-1#1",
+   "line": ""
+  },
+  {
+   "id": "5b70b8a97d8f",
+   "citation": "26 CFR 1.1374-1A(d)(1)(ii)",
+   "words": "28 percent of $48.00 ($73,000—$25,000), or $13,440",
+   "explanation": "$73,000 minus $25,000 is $48,000 (28 percent of which is $13,440), not $48.00.",
+   "shape": "",
+   "example": "1.1374-1A#3",
+   "line": "n4 -> $48,000 | n4 = n5 - n6"
+  },
+  {
+   "id": "f2bf4a62c03c",
+   "citation": "26 CFR 1.1385-1(c)(2)(ii)",
+   "words": "Depreciation deduction for 1965 ($1,950 divided by the 2 1⁄2 years of remaining life) 700",
+   "explanation": "Example 1 computes $1,950 divided by 2 1/2 years as $700, whereas $1,950 divided by 2.5 is $780.",
+   "shape": "arithmetic",
+   "example": "1.1385-1#2",
+   "line": "n17 -> 780 | n17 = n15 / 2.5"
+  },
+  {
+   "id": "4bfdf3886c92",
+   "citation": "26 CFR 1.141-12(k)",
+   "words": "P makes a payment ($6 million) for this use",
+   "explanation": "Example 3 incorporates Example 1's $5 million sale price to show a sale below the $6 million fair market value, yet states P pays $6 million.",
+   "shape": "",
+   "example": "1.141-12#2",
+   "line": ""
+  },
+  {
+   "id": "8e2eb2d80bfe",
+   "citation": "26 CFR 1.1474-2(a)(3)(ii)",
+   "words": "on the Form 1042 for 2014",
+   "explanation": "Example 2 concerns a 2016 dividend and 2016 Form 1042, but erroneously says 'Form 1042 for 2014'.",
+   "shape": "",
+   "example": "1.1474-2#2",
+   "line": ""
+  },
+  {
+   "id": "297e779b256f",
+   "citation": "26 CFR 1.163(j)-10(e)(4)",
+   "words": "A sells Building V to a third party for a $60 gain at the end of Year 1.",
+   "explanation": "The same gain from selling Building V is stated as \"$60\" in the facts and \"$60x\" in the analysis.",
+   "shape": "",
+   "example": "1.163(j)-10#12",
+   "line": ""
+  },
+  {
+   "id": "4f91a884a336",
+   "citation": "26 CFR 1.163(j)-2(h)(7)",
+   "words": "plus $5x of excess business interest expense treated as paid or accrued in the 2020 taxable year",
+   "explanation": "Example 7 states that the $5x of excess business interest expense is treated as paid or accrued in the 2022 taxable year, then parenthetically refers to it as treated as paid or accrued in the 2020 taxable year.",
+   "shape": "",
+   "example": "1.163(j)-2#7",
+   "line": ""
+  },
+  {
+   "id": "164c7a858a58",
+   "citation": "26 CFR 1.163(j)-3(c)(1)(ii)",
+   "words": "30 percent of X's 2019 ATI ($27x)",
+   "explanation": "Example 1(i) sets all facts in the 2021 taxable year with $90x ATI, while Example 1(ii) refers to X's 2019 ATI instead of 2021 ATI.",
+   "shape": "",
+   "example": "1.163(j)-3#1",
+   "line": ""
+  },
+  {
+   "id": "8edc8d1ac19e",
+   "citation": "26 CFR 1.163-10T(j)(2)(ii)",
+   "words": "1987 $120 = $20 × 6 months; 1988 $240 = $20 × 12 months; 1989 $120 = $20 × 6 months. Total $480",
+   "explanation": "In Example 3, W holds the residence for all 12 months of 1989 and 6 months of 1990, so 1989 should have 12 months ($240) and 1990 should have 6 months ($120) plus $1,680 unamortized points, instead of omitting 12 months between 1989 and 1990.",
+   "shape": "",
+   "example": "1.163-10T#14",
+   "line": "n13 -> $240 | n13 = n14 * n12"
+  },
+  {
+   "id": "5d761f874cb3",
+   "citation": "26 CFR 1.166-10(e)",
+   "words": "1976 820,000 8,300 1,400 7,900 Total 3,245,000 36,750 4,300 32,450",
+   "explanation": "In the 1976 row, gross losses of 8,300 minus recoveries of 1,400 equal 6,900, not 7,900, and the gross losses column sums to 35,750 rather than 36,750.",
+   "shape": "arithmetic",
+   "example": "1.166-10#1",
+   "line": "n18 -> 9,300 | n18 = n19 + n20"
+  },
+  {
+   "id": "4eda603830e7",
+   "citation": "26 CFR 1.167(b)-3(a)(2)(ii)",
+   "words": "36.4 .0525",
+   "explanation": "Under the table's formula, a remaining life of 36.4 years yields a decimal equivalent of 0.0535, not .0525 (which also breaks the table's monotonic increase between .0533 and .0536).",
+   "shape": "",
+   "example": "1.167(b)-3#2",
+   "line": "n1311 -> .0535 | n1311 = 2 * n1310 / (37 * 36.8)"
+  },
+  {
+   "id": "a78746a55554",
+   "citation": "26 CFR 1.167(b)-3(a)(2)(ii)",
+   "words": "34.2 .0566",
+   "explanation": "Under the table's formula, a remaining life of 34.2 years yields a decimal equivalent of 0.0568, not .0566 (which duplicates the 34.3 value).",
+   "shape": "",
+   "example": "1.167(b)-3#2",
+   "line": "n1355 -> .0568 | n1355 = 2 * n1354 / (35 * 34.4)"
+  },
+  {
+   "id": "2ae9f5f92693",
+   "citation": "26 CFR 1.168A-3(c)",
+   "words": "The adjusted basis of the facility on January 31, 1955, is $300,000",
+   "explanation": "The example gives two different dates (January 31, 1955, and January 1, 1955) for the pre-amortization adjusted basis of $300,000; January 1, 1955 is meant.",
+   "shape": "",
+   "example": "1.168A-3#1",
+   "line": ""
+  },
+  {
+   "id": "5138c5e91954",
+   "citation": "26 CFR 1.170A-10(b)(2)(ii)",
+   "words": "1972 500 100 $40",
+   "explanation": "In Example 3's 1974 table, $500 total excess less $100 treated as paid leaves $400, not $40, conflicting with the $400 total and subsequent calculation.",
+   "shape": "arithmetic",
+   "example": "1.170A-10#5",
+   "line": "n49 -> $400 | n49 = n47 - n48"
+  },
+  {
+   "id": "3656ae42d5bf",
+   "citation": "26 CFR 1.170A-4A(b)(4)(i)(D)",
+   "words": "the amount of the contribution as finally reduced is $400 [$1,00−($400 + $200)]",
+   "explanation": "In Example 1, the minuend is written as $1,00 rather than $1,000, conflicting with the $1,000 fair market value and the $400 result.",
+   "shape": "",
+   "example": "1.170A-4A#1",
+   "line": "n21 -> $1,000 | n21 = n20 + n23 + n24"
+  },
+  {
+   "id": "ce277f61fa1e",
+   "citation": "26 CFR 1.170A-4A(b)(4)(i)(D)",
+   "words": "($800/2=-$400)",
+   "explanation": "In Example 1, $800 divided by 2 equals $400, not -$400.",
+   "shape": "arithmetic",
+   "example": "1.170A-4A#1",
+   "line": "n9 -> $400 | n9 = n4 / 2"
+  },
+  {
+   "id": "0111489528fc",
+   "citation": "26 CFR 1.171-3(c)(4)(ii)(C)",
+   "words": "3/1/03 10,000.00 1,162.64 7,951.93",
+   "explanation": "In Example 1(v), qualified stated interest ($10,000.00) minus premium allocable ($1,162.64) and carryforward ($885.34) equals $7,952.02, not $7,951.93.",
+   "shape": "arithmetic",
+   "example": "1.171-3#1",
+   "line": "n73 -> $7,952.02 | n73 = n71 - n72 - n70"
+  },
+  {
+   "id": "de4efac72f79",
+   "citation": "26 CFR 1.199A-8(e)(5)(iii)",
+   "words": "is $9 ($100−$82.81−$9 NOL−$8.19 section 199A(g) deduction)",
+   "explanation": "The parenthetical calculation ($100 minus $82.81 minus $9 minus $8.19) equals $0, conflicting with the stated figure of $9.",
+   "shape": "arithmetic",
+   "example": "1.199A-8#5",
+   "line": "n15 -> $0 | n15 = n16 - n17 - n18 - n19"
+  },
+  {
+   "id": "b2d97de9d879",
+   "citation": "26 CFR 1.213-1(a)(4)(iii)",
+   "words": "Hospital and doctor bills—for F 4,350",
+   "explanation": "In Example 5, the listed amounts ($6,500, $4,350, $225, and $225) sum to $11,300 rather than $11,800; Example 3 gives F's bills as $4,850, which yields $11,800.",
+   "shape": "arithmetic",
+   "example": "1.213-1#6",
+   "line": "n6 -> $4,850 | n6 = n9 - n5 - n7 - n8"
+  },
+  {
+   "id": "89a913b4be42",
+   "citation": "26 CFR 1.213-1(b)(1)(ii)",
+   "words": "Total payments 320.00 Less: 1 percent of $10,000 (adjusted gross income) 100.00 Payments to be taken into account 20.00",
+   "explanation": "In the example table, $320.00 minus $100.00 equals $220.00, not $20.00 (the separate allocations above sum to $220.00).",
+   "shape": "arithmetic",
+   "example": "1.213-1#9",
+   "line": "n29 -> $220.00 | n29 = n25 - n28"
+  },
+  {
+   "id": "4a0769450060",
+   "citation": "26 CFR 1.267(c)-1(b)",
+   "words": "A 75 25 100 60 None 80 20 A W (A's wife) 25 75 100 20 None 80 60",
+   "explanation": "In the Example 1 table for O Corporation, the figures for A and AW place Actual, Constructive, and Total percentages in the wrong columns (listing 60%/20% as Actual, None as Constructive, 80% in Constructive/Total, and 20%/60% at the end), contradicting the text.",
+   "shape": "",
+   "example": "1.267(c)-1#1",
+   "line": ""
+  },
+  {
+   "id": "b0093c5efb0f",
+   "citation": "26 CFR 1.274-10(e)(2)(ii)(D)",
+   "words": "25,000 (8,300 plus 16,670)",
+   "explanation": "8,300 plus 16,670 equals 24,970, not 25,000; the Year 1 suspended basis was 8,330 (8,330 plus 16,670 equals 25,000).",
+   "shape": "arithmetic",
+   "example": "1.274-10#3",
+   "line": "n34 -> 8,330 | n34 = n33 - n35"
+  },
+  {
+   "id": "fc3eb06e785e",
+   "citation": "26 CFR 1.402(a)-1(b)(2)(ii)(D)(2)",
+   "words": "On hand Dec. 31, 1953 1,020 53,040 52",
+   "explanation": "In Example 2, adding $45,000 (cost of 900 shares on hand) and $8,000 (cost of 120 shares purchased) equals $53,000, not the stated total cost of $53,040.",
+   "shape": "arithmetic",
+   "example": "1.402(a)-1#2",
+   "line": "n17 -> $8,040 | n17 = n19 - n15"
+  },
+  {
+   "id": "0b5c77e4314f",
+   "citation": "26 CFR 1.402(g)-1(e)(5)(v)",
+   "words": "However, if the $500 is distributed by April 25, 1989, the distribution is excludable from A's gross income in 1989.",
+   "explanation": "Example 1 states a corrective distribution by April 25, 1989, is excludable from gross income, conflicting with the April 15 deadline in paragraphs (e)(2)(ii) and (e)(8)(i) (and even if April 15, 1989, was Saturday, the next business day was April 17, as noted in (e)(8)(ii)).",
+   "shape": "",
+   "example": "1.402(g)-1#2",
+   "line": ""
+  },
+  {
+   "id": "6281964bf7fe",
+   "citation": "26 CFR 1.411(b)-1(b)(1)",
+   "words": "at least $1,440 [$4,800 × 0.02 × 10]",
+   "explanation": "The bracketed formula $4,800 × 0.02 × 10 equals $960 rather than $1,440, using 0.02 instead of 0.03 under the 3 percent method.",
+   "shape": "arithmetic",
+   "example": "1.411(b)-1#6",
+   "line": "n14 -> 0.03 | n14 = n12 / (n13 * n15)"
+  },
+  {
+   "id": "9cdfbaa82c8b",
+   "citation": "26 CFR 1.411(b)-1(b)(1)",
+   "words": "at least $2,475 commencing at age 65 [0.03 × (0.050 × $15,000) × 11]",
+   "explanation": "The bracketed formula uses 0.050 (5 percent) instead of 0.50 (50 percent), yielding $247.50 rather than the stated $2,475.",
+   "shape": "",
+   "example": "1.411(b)-1#4",
+   "line": "n14 -> 0.50 | n14 = n11 / (n13 * n15 * n16)"
+  },
+  {
+   "id": "6a64c9a9539f",
+   "citation": "26 CFR 1.414(l)-1(f)(5)",
+   "words": "1 $5,000 ÷ $5,000 × $50,000.",
+   "explanation": "Footnote 1 explains the $500 benefit in the table, which equals $5,000 × $5,000 ÷ $50,000, whereas the written formula yields $50,000.",
+   "shape": "conversion",
+   "example": "1.414(l)-1#1",
+   "line": "n58 -> $50,000 | n58 = n57 * n47 / n50"
+  },
+  {
+   "id": "758a766912ad",
+   "citation": "26 CFR 1.414(r)-7(c)(2)(iv)(D)",
+   "words": "320",
+   "explanation": "In the Example 1 table for residual shared HCEs, 40% x 200 equals 80, not 320 (40% of the 800 HCEs is 320).",
+   "shape": "arithmetic",
+   "example": "1.414(r)-7#5",
+   "line": ""
+  },
+  {
+   "id": "ccc857e494e1",
+   "citation": "26 CFR 1.42-1T(d)(8)(ii)(J)",
+   "words": "More than 70 percent of the aggregate basis of the qualified low-income building and the land on which the building is located is financed",
+   "explanation": "$490,000 is exactly 70 percent of $700,000, not 'More than 70 percent', though the rule in paragraph (f)(1)(i) requires '70 percent or more'.",
+   "shape": "",
+   "example": "1.42-1T#4",
+   "line": ""
+  },
+  {
+   "id": "aebd8ef4f9c9",
+   "citation": "26 CFR 1.421-2(b)(1)(ii)",
+   "words": "less $1,000, the exercise price per share",
+   "explanation": "Example 1 states the exercise price is $10 per share for 100 shares, so $1,000 is the aggregate exercise price, not the price per share.",
+   "shape": "",
+   "example": "1.421-2#1",
+   "line": ""
+  },
+  {
+   "id": "0958961c1284",
+   "citation": "26 CFR 1.422-1(b)(2)(ii)",
+   "words": "Because the amount realized ($225) is greater than the value of the share at transfer ($200)",
+   "explanation": "Example 2 states the amount realized from the sale is $225 in one sentence and $250 (matching Example 1) in the next sentence.",
+   "shape": "",
+   "example": "1.422-1#2",
+   "line": "n9 -> $250 | n9 = n13"
+  },
+  {
+   "id": "620be9be8c49",
+   "citation": "26 CFR 1.441-3(f)(2)(ii)",
+   "words": "For its taxable year beginning February 1, 2001, Corp A's testing period is the taxable year ending January 31, 2000.",
+   "explanation": "Under paragraph (c)(2)(i) and Example 2, the immediately preceding taxable year (testing period) for a year beginning February 1, 2001 ends on January 31, 2001, not January 31, 2000.",
+   "shape": "",
+   "example": "1.441-3#1",
+   "line": ""
+  },
+  {
+   "id": "4d5f56ebf6c8",
+   "citation": "26 CFR 1.443-1(b)(1)(ii)",
+   "words": "Taxable income annualized ($8,900 × 12) 46,800",
+   "explanation": "After finding \"Taxable income for short period before annualizing 3,900\", the example states \"Taxable income annualized ($8,900 × 12) 46,800\", printing $8,900 where $3,900 × 12 = $46,800.",
+   "shape": "",
+   "example": "1.443-1#2",
+   "line": "n12 -> $3,900 | n12 = n14 / n13"
+  },
+  {
+   "id": "9affc1e1a887",
+   "citation": "26 CFR 1.443-1(b)(1)(ii)",
+   "words": "(120/365) × $30,000 = $9,835.89.",
+   "explanation": "In the paragraph (d)(2) example, (120/365) × $30,000 equals $9,863.01, not $9,835.89.",
+   "shape": "arithmetic",
+   "example": "1.443-1#6",
+   "line": "n5 -> $9,863.01 | n5 = 120 / 365 * n4"
+  },
+  {
+   "id": "9e6633cf2b42",
+   "citation": "26 CFR 1.443-1(b)(1)(ii)",
+   "words": "Partial tax on annual basis $60,000 at 52 percent $41,600",
+   "explanation": "In Example 3, the calculation writes $60,000 at 52 percent (which equals $31,200) instead of $80,000 at 52 percent to reach $41,600.",
+   "shape": "arithmetic",
+   "example": "1.443-1#3",
+   "line": "n22 -> $80,000 | n22 = n21"
+  },
+  {
+   "id": "aaf507bee50c",
+   "citation": "26 CFR 1.456-7(c)",
+   "words": "1963 500 100 100 100 100 $10",
+   "explanation": "One-fifth of $500 is $100, and the column total for 1967 is listed as 100, but the entry for 1967 in the 1963 row is written as $10.",
+   "shape": "",
+   "example": "1.456-7#1",
+   "line": "n78 -> $100 | n78 = n73 / 5"
+  },
+  {
+   "id": "e6663e669840",
+   "citation": "26 CFR 1.457-4(c)(3)(iv)(D)",
+   "words": "10 percent of compensation before salary reduction deferrals (in E's case, $1,000)",
+   "explanation": "Ten percent of Participant E's $15,000 compensation before salary reduction deferrals is $1,500, not $1,000.",
+   "shape": "",
+   "example": "1.457-4#8",
+   "line": "n5 -> $1,500 | n5 = n1 * 10 / 100"
+  },
+  {
+   "id": "54882eef2b81",
+   "citation": "26 CFR 1.45Y-4(d)",
+   "words": "is $1,500,000 out of $2.0 million, or 75 percent ($500,000/$2,000,000)",
+   "explanation": "In Example 4, $500,000/$2,000,000 equals 25 percent, contradicting the stated 75 percent ($1,500,000 out of $2.0 million).",
+   "shape": "arithmetic",
+   "example": "1.45Y-4#5",
+   "line": "n7 -> $1,500,000 | n7 = n4"
+  },
+  {
+   "id": "dc2ce2a3735f",
+   "citation": "26 CFR 1.466-1(c)(2)(ii)",
+   "words": "($13 in 1979)",
+   "explanation": "Example 2 states the $13 coupon redemption cost occurred in 1979, whereas Example 1 (incorporated by reference) and the summary table establish that the $13 cost occurred in the first 6 months of 1978 (for the 1977 taxable year).",
+   "shape": "",
+   "example": "1.466-1#2",
+   "line": ""
+  },
+  {
+   "id": "39c0cd4c1764",
+   "citation": "26 CFR 1.482-5(d)(6)",
+   "words": "A 1.6 13,000",
+   "explanation": "In Example 2(iii), 1.6 percent of USSub's 1996 sales ($500,000) is $8,000, not $13,000 (which is 2.6 percent, matching the table's ascending order).",
+   "shape": "",
+   "example": "1.482-5#2",
+   "line": "n26 -> 2.6 | n26 = n27 / n3 * 100"
+  },
+  {
+   "id": "20a8c97cd7c1",
+   "citation": "26 CFR 1.50A-5(a)(2)(i)(b)",
+   "words": "Period ending Dec. 31, 1973",
+   "explanation": "Example 1.(i) apportions WIN expenses for taxable year 1972, but the table header states 'Period ending Dec. 31, 1973' (swapped with Example 2.(i)).",
+   "shape": "",
+   "example": "1.50A-5#1",
+   "line": ""
+  },
+  {
+   "id": "e7c82e023789",
+   "citation": "26 CFR 1.535-2(f)(2)",
+   "words": "of which $8,000 is the excess of net long-term capital gain of $12,000 over a net short-term capital loss of $9,000.",
+   "explanation": "The excess of $12,000 over $9,000 is $3,000 (as confirmed later in the example), not $8,000 ($8,000 is the excess before the $5,000 carryover).",
+   "shape": "",
+   "example": "1.535-2#2",
+   "line": "n2 -> $3,000 | n2 = n3 - n4"
+  },
+  {
+   "id": "af8d289519ee",
+   "citation": "26 CFR 1.535-3(b)(1)(ii)",
+   "words": "Thus, the minimum credit provided by section 535(c)(2) exceeds the accumulated earnings and profits of X by $25,000.",
+   "explanation": "With $125,000 in accumulated earnings and profits, the $150,000 threshold exceeds them by $25,000, making the minimum credit $25,000 rather than $25,000 above $125,000.",
+   "shape": "",
+   "example": "1.535-3#1",
+   "line": ""
+  },
+  {
+   "id": "dc11d53bc3d4",
+   "citation": "26 CFR 1.57-4(e)",
+   "words": "the $60,000 increase in the 1972 taxable income as redetermined and the $30,000 decrease in the amount of the 1973 net operating loss remaining",
+   "explanation": "Example 7 transposes the years 1972 and 1973: 1973 is the taxable income year redetermined by $60,000, and 1972 is the net operating loss year whose carryover to 1974 decreases by $30,000.",
+   "shape": "",
+   "example": "1.57-4#7",
+   "line": ""
+  },
+  {
+   "id": "a775cb9df08c",
+   "citation": "26 CFR 1.6041-10(g)(5)",
+   "words": "extends until the start of the next information reporting period, in this case 2:59 a.m. on January 2",
+   "explanation": "Example 4 states the next information reporting period starts at 2:59 a.m., contradicting the introductory assumption that each gaming day begins at 3 a.m. and ends at 2:59 a.m.",
+   "shape": "",
+   "example": "1.6041-10#4",
+   "line": ""
+  },
+  {
+   "id": "88a8fb67cab5",
+   "citation": "26 CFR 1.61-21(d)(2)(ii)(C)",
+   "words": "the amount includible in the third year would be ($5,600-2,800) or $2,800",
+   "explanation": "The example states the employee is provided use of the automobile for two years, then computes an amount includible in the third year.",
+   "shape": "arithmetic",
+   "example": "1.61-21#6",
+   "line": ""
+  },
+  {
+   "id": "905c5b6001eb",
+   "citation": "26 CFR 1.617-2(d)(3)(i)",
+   "words": "Thus, if in 1970 the corporation incurred $400,000 of foreign exploration expenditures, the maximum which it could deduct under section 617(a) is $250,000.",
+   "explanation": "Example 2 states the transfer to the corporation occurred in 1971, so a 1970 expenditure by the corporation predates the transfer instead of following it.",
+   "shape": "",
+   "example": "1.617-2#5",
+   "line": ""
+  },
+  {
+   "id": "2bef66434a3f",
+   "citation": "26 CFR 1.617-4(a)(3)",
+   "words": "the amount realized upon its disposition ($300,000)",
+   "explanation": "Example 2 states the amount realized is $300,000, conflicting with the $400,000 sale price; $300,000 is the gain realized (excess of amount realized over adjusted basis).",
+   "shape": "",
+   "example": "1.617-4#2",
+   "line": "n7 -> $400,000 | n7 = n3 + n5"
+  },
+  {
+   "id": "b0010a34708b",
+   "citation": "26 CFR 1.6418-2(b)(4)(iii)(C)",
+   "words": "F receiving $80X",
+   "explanation": "Parts of $40X, $32X, and $80X sum to $152X rather than the $80X total transferred; F's later reduced pro rata share of $6X shows $8X was meant.",
+   "shape": "arithmetic",
+   "example": "1.6418-2#3",
+   "line": "n8 -> $8 | n8 = n4 - n6 - n7"
+  },
+  {
+   "id": "9a88bc08ba3a",
+   "citation": "26 CFR 1.642(c)-5(b)(8)",
+   "words": "C 100 ($10,000 divided by $100).",
+   "explanation": "Example 3(a) lists C as receiving 100 units for $10,000, conflicting with C's $60,000 contribution and the 600 units used in Example 3(c).",
+   "shape": "",
+   "example": "1.642(c)-5#4",
+   "line": "n11 -> 600 | n11 = n3 / n13"
+  },
+  {
+   "id": "2fd4be86221f",
+   "citation": "26 CFR 1.663(c)-5",
+   "words": "the taxable income of the estate for the 2000 taxable year is $2,939,400",
+   "explanation": "In Example 7, the facts state that the distributions, $3,000,000 dividend income, and $60,000 expenses occur during the estate's 2001 taxable year, but the conclusion attributes the resulting $2,939,400 taxable income to the 2000 taxable year.",
+   "shape": "",
+   "example": "1.663(c)-5#3",
+   "line": ""
+  },
+  {
+   "id": "5c7e54bcc3b9",
+   "citation": "26 CFR 1.6654-2(c)",
+   "words": "income tax and self-employment tax total $454.80 ($1,205.20 + 249.60 ($3,900 × 6.4 percent)).",
+   "explanation": "The sum of $1,205.20 and $249.60 is stated as $454.80, which conflicts with its addends and with the $1,454.80 used in the next sentence.",
+   "shape": "arithmetic",
+   "example": "1.6654-2#6",
+   "line": "n10 -> $1,454.80 | n10 = n11 + n12"
+  },
+  {
+   "id": "82579a16d828",
+   "citation": "26 CFR 1.72-11(c)(2)",
+   "words": "B will exclude only the first two monthly payments and $21 of the third monthly payment in 1995.",
+   "explanation": "Example 6 states B excludes $21 of the third monthly payment in 1995, then concludes from its own computation ($2,884.50 ÷ $75 = 38 23/50 payments) that B excludes $34.50 of that payment.",
+   "shape": "",
+   "example": "1.72-11#4",
+   "line": "n3 -> $34.50 | n3 = n30"
+  },
+  {
+   "id": "8822784a6676",
+   "citation": "26 CFR 1.852-4(b)(2)(ii)",
+   "words": "as a gain from the sale or exchange of a capital asset held for more than six months—",
+   "explanation": "Paragraph (d)(1) states the triggering long-term holding period as more than six months, conflicting with the 1-year/9-month/6-month holding period in (d)(1)(ii) and (b)(1)-(2).",
+   "shape": "",
+   "example": "1.852-4#1",
+   "line": ""
+  },
+  {
+   "id": "23e8dce0400b",
+   "citation": "26 CFR 1.858-1(d)",
+   "words": "The distribution of $75,000 on October 31, 1966, is, of course, a taxable dividend out of the earnings and profits for the year 1965.",
+   "explanation": "Example 2 states the $75,000 dividend was paid on October 31, 1965, during 1965, then refers to that same distribution as occurring on October 31, 1966.",
+   "shape": "",
+   "example": "1.858-1#2",
+   "line": ""
+  },
+  {
+   "id": "4a06134c1be4",
+   "citation": "26 CFR 1.861-11T(d)(4)(ii)(C)",
+   "words": "No portion of the $50,000 deduction of the YZ group is definitely related solely to specific property",
+   "explanation": "In the example, the combined interest expense of the YZ group is stated as $100,000 ($50,000 each) in the facts, not $50,000.",
+   "shape": "",
+   "example": "1.861-11T#1",
+   "line": "n20 -> $100,000 | n20 = n5"
+  },
+  {
+   "id": "6c9e00af3dca",
+   "citation": "26 CFR 1.861-17(g)(6)",
+   "words": "50% of the R&E expenditures, or $30,000 ($60,000x × 50%)",
+   "explanation": "The exclusive apportionment amount is stated as '$30,000' instead of '$30,000x', disagreeing with its formula '$60,000x × 50%' and the subsequent '$30,000x'.",
+   "shape": "",
+   "example": "1.861-17#6",
+   "line": ""
+  },
+  {
+   "id": "9745dc43c6ae",
+   "citation": "26 CFR 1.904(g)-3(k)(1)(ii)",
+   "words": "50% of the $600, or $300, of U.S. source income",
+   "explanation": "Example 6(ii)(D) uses '$600' and '$300' instead of '$600x' and '$300x', conflicting with the '$600x' in Table 14 and the 'x'-multiplied amounts throughout the example.",
+   "shape": "arithmetic",
+   "example": "1.904(g)-3#6",
+   "line": ""
+  },
+  {
+   "id": "21f785ee9cc1",
+   "citation": "26 CFR 1.962-1(c)(3)(iii)",
+   "words": "($1,074,88 minus $100,000)",
+   "explanation": "The parenthetical writes '$1,074,88' instead of '$1,074,988', omitting a digit so it disagrees with the stated pre-credit tax and difference.",
+   "shape": "",
+   "example": "1.962-1#1",
+   "line": "n108 -> 988 | n108 = n105 - n107 * 1000"
+  },
+  {
+   "id": "27a69364970c",
+   "citation": "26 CFR 1.963-2(d)(1)(iii)",
+   "words": "$4.98 (0.20 × 0.50 × [181/365 × $100])",
+   "explanation": "In Example 2(c), the formula 0.20 × 0.50 × (181/365 × $100) equals $4.96 (as correctly stated in Example 2(d)), not $4.98.",
+   "shape": "arithmetic",
+   "example": "1.963-2#4",
+   "line": "n24 -> $4.96 | n24 = n32"
+  },
+  {
+   "id": "521a455a9f35",
+   "citation": "26 CFR 1.965-2(j)(1)(ii)(C)(3)",
+   "words": "of $3.50x (($21x−$3.50x) × (20u/120u−20u))",
+   "explanation": "Missing parentheses around \"120u−20u\" make the written formula (($21x−$3.50x) × (20u/120u−20u)) disagree with the stated result of $3.50x (which requires 20u/(120u−20u), as written in the next sentence).",
+   "shape": "",
+   "example": "1.965-2#1",
+   "line": ""
+  },
+  {
+   "id": "5811a06e6745",
+   "citation": "26 CFR 25.2523(a)-1(b)(3)(ii)",
+   "words": "applied against the gift made in the first calendar quarter of 1971",
+   "explanation": "Example 5 states all gifts were made in 1972, but refers to the first-quarter gift as made in 1971.",
+   "shape": "",
+   "example": "25.2523(a)-1#2",
+   "line": ""
+  },
+  {
+   "id": "692f4c7cc4e8",
+   "citation": "26 CFR 26.2642-1(d)",
+   "words": "the rate of tax applicable to the transfer (applicable rate) will be .333",
+   "explanation": "55 percent multiplied by .60 equals .33 (.330), not .333.",
+   "shape": "arithmetic",
+   "example": "26.2642-1#1",
+   "line": "n12 -> .33 | n12 = n13 * n14"
+  },
+  {
+   "id": "89c43418e17e",
+   "citation": "26 CFR 301.6316-3(b)(4)",
+   "words": "currency is $33.49, determined as follows:",
+   "explanation": "The text disagrees with itself: the intro states $33.49 (correct: $1,227.37 minus $1,193.88), while the final line states 83.49.",
+   "shape": "",
+   "example": "301.6316-3#1",
+   "line": "n32 -> 33.49 | n32 = n28 - n31"
+  },
+  {
+   "id": "44dba84092e8",
+   "citation": "26 CFR 301.6316-6(b)",
+   "words": "Total estimated adjusted gross income 13,000",
+   "explanation": "The four listed items of estimated adjusted gross income ($8,000, $875, $3,000, and $1,625) sum to $13,500, not $13,000.",
+   "shape": "arithmetic",
+   "example": "301.6316-6#1",
+   "line": "n5 -> 13,500 | n5 = n1 + n2 + n3 + n4"
+  },
+  {
+   "id": "5a1f3c254cfb",
+   "citation": "26 CFR 301.6361-1(d)(3)(iv)",
+   "words": "$500 ($5,000 + $800 × $8,000)",
+   "explanation": "The formula '$5,000 + $800 × $8,000' does not equal $500; the operators were garbled from '$5,000 × $800 ÷ $8,000'.",
+   "shape": "",
+   "example": "301.6361-1#5",
+   "line": ""
+  },
+  {
+   "id": "49199df07907",
+   "citation": "26 CFR 301.6651-1(d)",
+   "words": "Addition to tax under section 6651(a)(1) $50",
+   "explanation": "In Example 1(a), subtracting $2 from $60 yields $58 (as stated in the preceding sentence), not $50.",
+   "shape": "",
+   "example": "301.6651-1#1",
+   "line": "n27 -> $58 | n27 = n25 - n26"
+  },
+  {
+   "id": "7ad14c93e831",
+   "citation": "26 CFR 46.4375-1(b)(1)(ii)(D)",
+   "words": "47,750 (12,500 + 12,250 + 12,000 + 11,250) divided by 4, or 12,000.",
+   "explanation": "The sum of 12,500 + 12,250 + 12,000 + 11,250 is 48,000, not 47,750 (and 47,750 divided by 4 is 11,937.5, whereas 48,000 divided by 4 is 12,000).",
+   "shape": "arithmetic",
+   "example": "46.4375-1#2",
+   "line": "n30 -> 48,000 | n30 = n31 + n32 + n33 + n34"
+  },
+  {
+   "id": "8bea0ff5f31e",
+   "citation": "26 CFR 46.4375-1(b)(1)(ii)(D)",
+   "words": "for Policy B, Insurance Company B must count lives covered on a single date falling in each of March 2014, June 2014, September 2014 and December 2014",
+   "explanation": "For a policy year ending February 28, 2014, the first paragraph of the example states the counting dates fall in March, June, September, and December 2014, contradicting both the policy year and the 2013 dates used in paragraph (iii) of the example.",
+   "shape": "",
+   "example": "46.4375-1#2",
+   "line": ""
+  },
+  {
+   "id": "129de01c5b5b",
+   "citation": "26 CFR 6a.6652(g)-1(g)",
+   "words": "Penalty incurred in 1982:",
+   "explanation": "Example (3) labels the table 'Penalty incurred in 1982', conflicting with the preceding sentence and the 1983 day counts showing the penalty was incurred in 1983.",
+   "shape": "",
+   "example": "6a.6652(g)-1#3",
+   "line": ""
+  }
+ ],
+ "also": [
+  {
+   "id": "8fe85a19ef97",
+   "citation": "26 CFR 1.1232-3A(a)(2)(ii)",
+   "words": "allowed a deduction, in computing adjusted gross income, of $601.25 in 1975",
+   "explanation": "Line (5) of Example 6 computes the adjustment as \"601.55\" ($4,070.10 minus $3,468.55), and the next sentence decreases basis by \"$601.55\", but the text in between states a deduction \"of $601.25 in 1975\".",
+   "kind": "figureSlip",
+   "example": "1.1232-3A#10",
+   "printed": "$601.25"
+  },
+  {
+   "id": "7686c7316192",
+   "citation": "26 CFR 1.1348-2(d)(3)(ii)",
+   "words": "A's total earned income is $36,000 ($80,000 + $60,000).",
+   "explanation": "In Example 5, salary is $80,000 and laundry earned income is $6,000 (total $86,000), clashing with '$36,000 ($80,000 + $60,000)', which is also internally inconsistent.",
+   "kind": "figureSlip",
+   "example": "1.1348-2#5",
+   "printed": "$60,000"
+  },
+  {
+   "id": "f6a5c6fb494d",
+   "citation": "26 CFR 1.1367-1(h)",
+   "words": "a basis of $5 per share in the second block of 100 shares",
+   "explanation": "Example 2(ii) describes the second block as 100 shares, conflicting with Example 2(i), which states that the additional block consists of 50 shares (making 100 shares in total).",
+   "kind": "figureSlip",
+   "example": "1.1367-1#2",
+   "printed": "100"
+  },
+  {
+   "id": "01c7968d20d0",
+   "citation": "26 CFR 301.6211-1(e)",
+   "words": "Balance 51,600",
+   "explanation": "In Example 1, the balance after subtracting no rebates from 1,600 is misprinted as '51,600' instead of '$1,600' or '1,600'.",
+   "kind": "wrongWord",
+   "example": "301.6211-1#1",
+   "printed": "51,600"
+  },
+  {
+   "id": "e462f903ff1e",
+   "citation": "26 CFR 31.3402(k)-1(c)(1)(iii)",
+   "words": "The taxes imposed with respect to the regular wage (a total of $74l) should be satisfied first.",
+   "explanation": "Example 1 states the total federal taxes on the regular wage as '$74l', whereas the table's figures ($1.76 and $5.65) sum to $7.41.",
+   "kind": "wrongWord",
+   "example": "31.3402(k)-1#1",
+   "printed": "$74"
+  }
+ ]
+}
