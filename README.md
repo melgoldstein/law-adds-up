@@ -116,7 +116,7 @@ Three AI searches, independent of each other, found no earlier work that lets an
 * An old edition counts only if all numbers of the calculation stand there in the same words. So an age is a minimum: a text that was reworded or moved to another section starts again.
 * 144 examples hold pictures, mostly formulas, that neither the readers nor the defenders saw. 8,894 examples have at least three amounts. 5 of them are left out: our converter damaged a power or a number in 4, and in one the tags gave away an old mistake that we had put back. 206 more were seen only with a hidden mistake in them. That leaves 8,683. And 12 long ones are cut after 30,000 characters.
 * The recordings hold the answers, the names of the tools that a run used, and the SHA-256 of the page that it read. Folder paths were replaced by `<folder>`.
-* Tested on Windows 11 with Python 3.12. Linux: not tested yet (the file for GitHub's checks is ready).
+* Tested on Windows 11 with Python 3.12, and by GitHub on Windows and Linux with Python 3.10 and 3.13.
 
 ## Licence
 
