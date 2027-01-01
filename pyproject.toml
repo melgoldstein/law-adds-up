@@ -1,0 +1,20 @@
+[project]
+name = "law-adds-up"
+version = "1.0.0"
+description = "AI readers accuse printed numbers in the worked examples of the US tax regulations; an exact program checks whether the numbers really contradict each other."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []  # it runs from this folder and needs nothing but Python
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 200
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E731"]
